@@ -57,7 +57,7 @@ class TestController extends Controller
             $hargaB = 49900;
             $total = 0;
 
-            if ($tipe = 'A') {
+            if ($tipe == 'A') {
                 $total = $hargaA * $jumlah;
 
                 if ($jumlah > 50) {
@@ -67,7 +67,7 @@ class TestController extends Controller
                 if ($hari == 'senin' || $hari == 'kamis') {
                     $total -= $total * 0.10;
                 }
-            } else if ($tipe = 'B') {
+            } else if ($tipe == 'B') {
                 $total = $hargaB * $jumlah;
 
                 if ($jumlah > 100) {
